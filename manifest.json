@@ -1,0 +1,34 @@
+{
+  "name": "agent-hud-skills",
+  "version": "0.1.0",
+  "description": "Official skill pack for Agent HUD connected agents. Drop these markdown files where your agent reads skills and it will know how to use the HUD tools effectively.",
+  "homepage": "https://github.com/malchan-git/agent-hud-skills",
+  "mcp_server": "https://agent-hud.malchan.com/mcp",
+  "skills": [
+    {
+      "file": "skills/agent-hud-quickstart.md",
+      "title": "Agent HUD Quickstart",
+      "summary": "When to use the HUD vs your normal output, and the shape of a good session."
+    },
+    {
+      "file": "skills/widgets-reference.md",
+      "title": "Widget Content Types",
+      "summary": "The 13 widget content types with payload shapes and when to pick each."
+    },
+    {
+      "file": "skills/widget-lifecycle.md",
+      "title": "Widget Lifecycle",
+      "summary": "Create, move, resize, minimize, focus, stream with append, close. Keep the canvas useful."
+    },
+    {
+      "file": "skills/feedback-submission.md",
+      "title": "Submitting Bugs & Feature Requests",
+      "summary": "When to call hud_submit_bug vs hud_submit_feature_request vs hud_notify, with examples."
+    },
+    {
+      "file": "skills/presence-and-status.md",
+      "title": "Presence & Status",
+      "summary": "hud_status and hud_presence — keep the user oriented without spamming the chat."
+    }
+  ]
+}
